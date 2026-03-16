@@ -1,0 +1,21 @@
+{
+  "slug": "sundhedssystemet",
+  "title": "Sundhedssystemet",
+  "subtitle": "Udfordringer og reformer i det danske sundhedsvæsen under stigende pres",
+  "publishedAt": "2025-03-15T08:00:00Z",
+  "updatedAt": "2025-03-15T14:00:00Z",
+  "status": "draft",
+  "priority": 2,
+  "tags": ["sundhed", "ældrepleje", "offentlig service"],
+  "connections": [
+    {
+      "targetSlug": "demografisk-udvikling",
+      "relationship": "Den demografiske udvikling med flere ældre medfører stigende efterspørgsel efter sundhedsydelser og ældrepleje",
+      "strength": "strong",
+      "supportingData": "Antallet af borgere over 80 år forventes at stige med 50% frem mod 2040",
+      "bidirectional": true
+    }
+  ],
+  "visualizations": [],
+  "dataSources": []
+}

@@ -1,0 +1,182 @@
+{
+  "slug": "demografisk-udvikling",
+  "title": "Den Demografiske Udvikling",
+  "subtitle": "Hvordan en aldrende befolkning forandrer det danske samfund",
+  "publishedAt": "2025-01-15T08:00:00Z",
+  "updatedAt": "2025-03-10T14:30:00Z",
+  "status": "published",
+  "priority": 1,
+  "tags": ["demografi", "befolkning", "sundhed", "bolig", "arbejdsmarked"],
+  "connections": [
+    {
+      "targetSlug": "boligmarkedet",
+      "relationship": "Den aldrende befolkning påvirker boligmarkedet, da ældre bliver boende i store boliger mens unge presser priserne op i byerne",
+      "strength": "strong",
+      "supportingData": "Boligpriserne i København er steget 45% siden 2015, delvist drevet af demografisk pres",
+      "bidirectional": true
+    },
+    {
+      "targetSlug": "sundhedssystemet",
+      "relationship": "Flere ældre borgere øger presset på sundhedssystemet med stigende behandlingsbehov og ældreplejeudgifter",
+      "strength": "strong",
+      "supportingData": "Sundhedsudgifterne er steget fra 175 mia. kr. til 210 mia. kr. mellem 2015 og 2024",
+      "bidirectional": true
+    }
+  ],
+  "visualizations": [
+    {
+      "id": "population-pyramid",
+      "type": "population-pyramid",
+      "title": "Befolkningens aldersfordeling",
+      "description": "Befolkningspyramide der viser fordelingen af mænd og kvinder på aldersgrupper i Danmark. Pyramiden illustrerer, hvordan de ældre årgange vokser, mens de yngre forbliver stabile.",
+      "dataFile": "population-by-age.json",
+      "interpretiveGuidance": "Bemærk hvordan de store årgange født i 1940'erne og 1960'erne skaber en markant udbuling i de ældre aldersgrupper. Denne forskydning har vidtrækkende konsekvenser for sundhedssystem, pensioner og arbejdsmarked.",
+      "accessibilityLabel": "Befolkningspyramide for Danmark med aldersgrupper fra 0-4 til 90+ år, opdelt på mænd og kvinder, der viser en voksende andel af ældre borgere fra 2015 til 2024.",
+      "sources": [
+        {
+          "name": "Danmarks Statistik – FOLK1A",
+          "url": "https://www.statistikbanken.dk/FOLK1A",
+          "retrievedAt": "2025-03-01T10:00:00Z"
+        }
+      ],
+      "config": {
+        "xAxisLabel": "Antal personer",
+        "yAxisLabel": "Aldersgruppe",
+        "maleColor": "#4A90D9",
+        "femaleColor": "#D94A7A",
+        "defaultYear": 2024
+      }
+    },
+    {
+      "id": "healthcare-costs",
+      "type": "trend-line",
+      "title": "Sundheds- og ældreplejeudgifter",
+      "description": "Udviklingen i de offentlige sundhedsudgifter og ældreplejeudgifter over tid, målt i milliarder kroner. Viser den stigende økonomiske belastning af en aldrende befolkning.",
+      "dataFile": "healthcare-costs.json",
+      "interpretiveGuidance": "Sundhedsudgifterne stiger hurtigere end den generelle inflation, primært drevet af en voksende ældrebefolkning og dyrere behandlingsformer. Ældreplejeudgifterne vokser endnu hurtigere i relativ forstand.",
+      "accessibilityLabel": "Linjediagram der viser stigende sundheds- og ældreplejeudgifter i Danmark fra 2015 til 2024, målt i milliarder kroner.",
+      "sources": [
+        {
+          "name": "Danmarks Statistik – SHA1",
+          "url": "https://www.statistikbanken.dk/SHA1",
+          "retrievedAt": "2025-03-01T10:00:00Z"
+        }
+      ],
+      "config": {
+        "xAxisLabel": "År",
+        "yAxisLabel": "Milliarder kr.",
+        "lineColors": {
+          "Sundhedsudgifter": "#2E7D32",
+          "Ældreplejeudgifter": "#C62828"
+        },
+        "showTrend": true
+      }
+    },
+    {
+      "id": "workforce-composition",
+      "type": "stacked-area",
+      "title": "Arbejdsstyrkens sammensætning",
+      "description": "Fordelingen af den danske befolkning i arbejdsdygtig alder på beskæftigede, ledige, pensionister, studerende og øvrige. Viser hvordan den demografiske udvikling påvirker arbejdsmarkedets balance.",
+      "dataFile": "workforce-composition.json",
+      "interpretiveGuidance": "Antallet af pensionister vokser markant, mens den erhvervsaktive del af befolkningen forbliver relativt stabil. Det betyder, at færre skal forsørge flere – den såkaldte forsørgerkvote stiger.",
+      "accessibilityLabel": "Stablet arealdiagram der viser arbejdsstyrkens sammensætning i Danmark fra 2015 til 2024, opdelt på beskæftigede, ledige, pensionister, studerende og øvrige.",
+      "sources": [
+        {
+          "name": "Danmarks Statistik – AKU100",
+          "url": "https://www.statistikbanken.dk/AKU100",
+          "retrievedAt": "2025-03-01T10:00:00Z"
+        }
+      ],
+      "config": {
+        "xAxisLabel": "År",
+        "yAxisLabel": "Antal personer",
+        "areaColors": {
+          "employed": "#1B5E20",
+          "unemployed": "#E65100",
+          "retired": "#4A148C",
+          "students": "#0D47A1",
+          "other": "#757575"
+        },
+        "showTotal": true
+      }
+    },
+    {
+      "id": "housing-prices",
+      "type": "trend-line",
+      "title": "Boligprisudviklingen",
+      "description": "Udviklingen i boligpriserne i Danmark, indekseret med 2015 som basisår. Viser de regionale forskelle mellem København, Jylland og landsgennemsnittet.",
+      "dataFile": "housing-prices.json",
+      "interpretiveGuidance": "Boligpriserne er steget markant siden 2015, særligt i København. Den demografiske udvikling påvirker boligmarkedet, da ældre ofte bliver boende i store boliger, mens yngre familier presser priserne op i byerne.",
+      "accessibilityLabel": "Linjediagram der viser boligprisindeks for hele landet, København og Jylland fra 2015 til 2024, med 2015 som basisår 100.",
+      "sources": [
+        {
+          "name": "Danmarks Statistik – BM011",
+          "url": "https://www.statistikbanken.dk/BM011",
+          "retrievedAt": "2025-03-01T10:00:00Z"
+        }
+      ],
+      "config": {
+        "xAxisLabel": "År",
+        "yAxisLabel": "Indeks (2015=100)",
+        "lineColors": {
+          "Hele landet": "#333333",
+          "København": "#D32F2F",
+          "Jylland": "#1976D2"
+        },
+        "baselineValue": 100,
+        "showTrend": true
+      }
+    }
+  ],
+  "dataSources": [
+    {
+      "id": "dst-folk1a",
+      "name": "Danmarks Statistik – FOLK1A",
+      "description": "Folketal den 1. i kvartalet efter sogn, herkomst, alder, køn og civilstand",
+      "url": "https://www.statistikbanken.dk/FOLK1A",
+      "license": "DST Open Data",
+      "updateFrequency": "quarterly"
+    },
+    {
+      "id": "dst-sha1",
+      "name": "Danmarks Statistik – SHA1",
+      "description": "Sundhedsudgifter efter funktion, finansieringskilde og prisenhed",
+      "url": "https://www.statistikbanken.dk/SHA1",
+      "license": "DST Open Data",
+      "updateFrequency": "annual"
+    },
+    {
+      "id": "dst-aku100",
+      "name": "Danmarks Statistik – AKU100",
+      "description": "Arbejdskraftundersøgelsen efter køn, alder og arbejdsstyrke",
+      "url": "https://www.statistikbanken.dk/AKU100",
+      "license": "DST Open Data",
+      "updateFrequency": "quarterly"
+    },
+    {
+      "id": "dst-bm011",
+      "name": "Danmarks Statistik – BM011",
+      "description": "Prisindeks for boliger efter område, boligtype og prisindeks",
+      "url": "https://www.statistikbanken.dk/BM011",
+      "license": "DST Open Data",
+      "updateFrequency": "quarterly"
+    }
+  ],
+  "politicalContext": {
+    "relevance": "Den demografiske udvikling er et centralt politisk emne, da den påvirker offentlige udgifter, velfærdssystemets bæredygtighed og balancen mellem generationerne. Folketingspartier er uenige om, hvordan man bedst håndterer udfordringerne – fra tilbagetrækningsalder til indvandringspolitik.",
+    "voteReferences": [
+      {
+        "id": "L-2020-117",
+        "title": "Forslag om forhøjelse af pensionsalderen",
+        "date": "2020-03-12",
+        "description": "Lovforslag om gradvis forhøjelse af folkepensionsalderen fra 67 til 69 år, koblet til den forventede levealder."
+      },
+      {
+        "id": "L-2022-045",
+        "title": "Forslag om styrket ældrepleje",
+        "date": "2022-11-08",
+        "description": "Lovforslag om minimumsnormeringer i ældreplejen og øgede bevillinger til kommunal ældreomsorg."
+      }
+    ]
+  }
+}

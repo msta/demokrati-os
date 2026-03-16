@@ -1,0 +1,14 @@
+[
+  { "letter": "A", "name": "Socialdemokratiet", "color": "#E4002B", "shortName": "S" },
+  { "letter": "B", "name": "Radikale Venstre", "color": "#E07700", "shortName": "RV" },
+  { "letter": "C", "name": "Det Konservative Folkeparti", "color": "#00583C", "shortName": "KF" },
+  { "letter": "F", "name": "SF – Socialistisk Folkeparti", "color": "#D71920", "shortName": "SF" },
+  { "letter": "I", "name": "Liberal Alliance", "color": "#00A99D", "shortName": "LA" },
+  { "letter": "O", "name": "Dansk Folkeparti", "color": "#005078", "shortName": "DF" },
+  { "letter": "V", "name": "Venstre", "color": "#004B87", "shortName": "V" },
+  { "letter": "Ø", "name": "Enhedslisten", "color": "#E6801A", "shortName": "EL" },
+  { "letter": "Å", "name": "Alternativet", "color": "#2B8738", "shortName": "ALT" },
+  { "letter": "M", "name": "Moderaterne", "color": "#733280", "shortName": "M" },
+  { "letter": "D", "name": "Nye Borgerlige", "color": "#004450", "shortName": "NB" },
+  { "letter": "Æ", "name": "Danmarksdemokraterne", "color": "#0F854B", "shortName": "DD" }
+]

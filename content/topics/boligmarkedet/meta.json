@@ -1,0 +1,21 @@
+{
+  "slug": "boligmarkedet",
+  "title": "Boligmarkedet",
+  "subtitle": "Hvordan boligpriserne og boligmanglen påvirker danske familier og samfundet",
+  "publishedAt": "2025-03-15T08:00:00Z",
+  "updatedAt": "2025-03-15T14:00:00Z",
+  "status": "draft",
+  "priority": 3,
+  "tags": ["bolig", "økonomi", "urbanisering"],
+  "connections": [
+    {
+      "targetSlug": "demografisk-udvikling",
+      "relationship": "Befolkningssammensætningen påvirker boligefterspørgslen, da flere ældre bliver boende i store boliger mens unge familier søger mod byerne",
+      "strength": "strong",
+      "supportingData": "Antallet af enlige ældre i boliger med 3+ værelser er steget med 12% siden 2015",
+      "bidirectional": true
+    }
+  ],
+  "visualizations": [],
+  "dataSources": []
+}

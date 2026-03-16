@@ -1,0 +1,50 @@
+{
+  "slug": "TOPIC_SLUG",
+  "title": "Topic Title in Danish",
+  "subtitle": "A concise subtitle describing the topic's relevance to Danish democracy",
+  "publishedAt": "2025-01-01T00:00:00Z",
+  "updatedAt": "2025-01-01T00:00:00Z",
+  "status": "draft",
+  "priority": 10,
+  "tags": ["tag1", "tag2"],
+  "connections": [],
+  "visualizations": [
+    {
+      "id": "VISUALIZATION_ID",
+      "type": "trend-line",
+      "title": "Visualization Title",
+      "description": "A detailed description of what this visualization shows and why it matters.",
+      "dataFile": "DATA_FILE_NAME.json",
+      "interpretiveGuidance": "Guidance helping users understand the data correctly, noting potential misconceptions.",
+      "commonMisconceptions": [
+        "A common misconception about this data"
+      ],
+      "accessibilityLabel": "A descriptive label for screen readers explaining the visualization content.",
+      "sources": [
+        {
+          "name": "Data Source Name",
+          "url": "https://example.com/data-source",
+          "retrievedAt": "2025-01-01T00:00:00Z"
+        }
+      ],
+      "config": {
+        "xAxisLabel": "X Axis",
+        "yAxisLabel": "Y Axis"
+      }
+    }
+  ],
+  "dataSources": [
+    {
+      "id": "SOURCE_ID",
+      "name": "Data Source Name",
+      "description": "Description of the data source and what it provides.",
+      "url": "https://example.com/data-source",
+      "license": "Open Data",
+      "updateFrequency": "annual"
+    }
+  ],
+  "politicalContext": {
+    "relevance": "Explanation of how this topic relates to Danish political debate.",
+    "voteReferences": []
+  }
+}

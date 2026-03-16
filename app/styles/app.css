@@ -1,0 +1,67 @@
+@import "tailwindcss";
+
+@theme {
+  /* Danish-inspired color palette */
+  --color-primary-50: #f0f4f8;
+  --color-primary-100: #d9e2ec;
+  --color-primary-200: #bcccdc;
+  --color-primary-300: #9fb3c8;
+  --color-primary-400: #829ab1;
+  --color-primary-500: #627d98;
+  --color-primary-600: #486581;
+  --color-primary-700: #334e68;
+  --color-primary-800: #243b53;
+  --color-primary-900: #102a43;
+
+  /* Political party colors */
+  --color-party-a: #E4002B;
+  --color-party-b: #E07700;
+  --color-party-c: #00583C;
+  --color-party-f: #D71920;
+  --color-party-i: #00A99D;
+  --color-party-o: #005078;
+  --color-party-v: #004B87;
+  --color-party-oe: #E6801A;
+  --color-party-aa: #2B8738;
+  --color-party-m: #733280;
+  --color-party-d: #004450;
+  --color-party-ae: #0F854B;
+
+  /* Typography */
+  --font-sans: 'Inter', system-ui, -apple-system, sans-serif;
+
+  /* Spacing */
+  --container-max: 1200px;
+}
+
+/* Base styles */
+body {
+  font-family: var(--font-sans);
+  color: var(--color-primary-900);
+  background: white;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Skip to content link for accessibility */
+.skip-to-content {
+  position: absolute;
+  left: -9999px;
+  top: auto;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+}
+
+.skip-to-content:focus {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: auto;
+  height: auto;
+  padding: 1rem 1.5rem;
+  background: var(--color-primary-900);
+  color: white;
+  z-index: 9999;
+  font-weight: 600;
+}

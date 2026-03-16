@@ -1,0 +1,12 @@
+[
+  { "year": 2015, "employed": 2720000, "unemployed": 173000, "retired": 1052000, "students": 382000, "other": 298000, "total": 4625000 },
+  { "year": 2016, "employed": 2748000, "unemployed": 163000, "retired": 1068000, "students": 386000, "other": 295000, "total": 4660000 },
+  { "year": 2017, "employed": 2781000, "unemployed": 155000, "retired": 1085000, "students": 389000, "other": 291000, "total": 4701000 },
+  { "year": 2018, "employed": 2810000, "unemployed": 147000, "retired": 1098000, "students": 391000, "other": 289000, "total": 4735000 },
+  { "year": 2019, "employed": 2832000, "unemployed": 142000, "retired": 1115000, "students": 394000, "other": 287000, "total": 4770000 },
+  { "year": 2020, "employed": 2785000, "unemployed": 168000, "retired": 1132000, "students": 401000, "other": 302000, "total": 4788000 },
+  { "year": 2021, "employed": 2815000, "unemployed": 152000, "retired": 1148000, "students": 398000, "other": 296000, "total": 4809000 },
+  { "year": 2022, "employed": 2856000, "unemployed": 138000, "retired": 1167000, "students": 395000, "other": 285000, "total": 4841000 },
+  { "year": 2023, "employed": 2871000, "unemployed": 141000, "retired": 1189000, "students": 393000, "other": 282000, "total": 4876000 },
+  { "year": 2024, "employed": 2882000, "unemployed": 145000, "retired": 1212000, "students": 390000, "other": 279000, "total": 4908000 }
+]
